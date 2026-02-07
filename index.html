@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Modern Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <h1>💰 Expense Tracker PRO</h1>
+  <button id="modeToggle">🌙</button>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>Add New Expense</h3>
+
+    <input id="title" type="text" placeholder="Expense name">
+    <input id="amount" type="number" placeholder="Amount">
+
+    <button id="addBtn" class="primary">Add Expense</button>
+    <p id="message"></p>
+  </div>
+
+  <div class="card">
+    <h3>Your Expenses</h3>
+    <ul id="list"></ul>
+    <h2>Total: $<span id="total">0</span></h2>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
